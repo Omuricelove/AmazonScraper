@@ -1,0 +1,9 @@
+# Ignore the Virtual Environment
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+__pycache__/
+
+# Keep the code and data
+# (Everything else will be added)
